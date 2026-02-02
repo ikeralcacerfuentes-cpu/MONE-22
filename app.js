@@ -1,4 +1,4 @@
-const SCRIPT_URL = "PEGA_AQUI_TU_URL_DEL_WEBAPP"; // .../exec
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyP0CcBs9W8YtPgM0yq4N6T0rt1jrrHSKwrrS7PnZZ6ZFtakVp64Nu_5CX9gE25MQjm1Q/exec"; // .../exec
 const ADMIN_PASS = "0801";
 
 const LS_SESSION = "mone_session";
